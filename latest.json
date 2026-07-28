@@ -1,15 +1,15 @@
 {
-  "version": "1.4.6",
-  "notes": "- 修复：部分用户在国内网络环境下无法检测到新版本的问题（软件内更新检测的国内加速线路已切换为更稳定的路径）\n\n升级安装不会影响已有配置和激活状态。",
-  "pub_date": "2026-07-28T03:30:23.641Z",
+  "version": "1.4.7",
+  "notes": "- 新增：脚本面板 / 脚本库支持\"绑定文件夹\"，绑定后一键刷新即可同步文件夹内新增的脚本（替代原来的一次性导入）\n- 新增：脚本库也支持\"面板自启\"，解锁后自动打开\n- 新增：脚本执行支持中途终止（仅能打断脚本自身尚未执行的语句，无法撤销已经做出的操作）\n- 新增：首次启用 SAP GUI 脚本功能时增加风险确认提示；未启用时执行脚本会给出明确报错并引导前往设置开启\n- 修复：独立搜索窗口执行连接绑定的脚本时未正确限定所属系统，可能连到错误系统的问题\n- 优化：脚本执行目标定位在同 SID 的不同环境下更准确（新增客户端+用户名辅助判断）\n- 优化：连接脚本窗口右下角显示所属系统 SID\n- 修复：分组归档/删除后 VPN 页签仍显示已删除分组遗留的孤儿数据\n- 优化：VPN 无信息时的提示文案更简洁\n\n升级安装不会影响已有配置和激活状态。",
+  "pub_date": "2026-07-28T15:39:48.140Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0xoanpFSTQyUkYxNy9HczkydUxrVG52SDN3RTVpV1k0cFp6UHllY2dLbHE3S0orYWRkbjArOXNyaDROMWhrUHo1RHRoeWxod2ZWcFdNK0tKa0NQSWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MjA5NDIwCWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNC42X3g2NC1zZXR1cC5leGUKR1pFcm55eWVnQ0x0Ujh0cUNaVVA4SnYrajAyUFRiTE1aYjRHQjJrelhJZ0dvbnUrNWV1bk1iakdWWlRETEdTcWhUWXJsWS9QQk9PcEoySHBDOGM2Q1E9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.4.6/SAPLoginManager_1.4.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0Y2Y0FvOTBmRDVlRW16WUM5bkp4SFNKTXRoUTIxVkRkNW8xeU9FbUp3MFl1YjEyZEFNRUtoTHRmdTVKc05Wamk1UnI0bzRXZ0dYditzVVduUnlMRHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MjUzMTg0CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNC43X3g2NC1zZXR1cC5leGUKYXRZenJqazVtcDZiVktYMXpZdm4velByU0V4RnJzM1A2S3pCVERmc0crQ0ZqYmhHSjl5WjBVdjNDUWFiTjFoQnp2SFpMNzdSOXk5cGxhRllHUExIREE9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.4.7/SAPLoginManager_1.4.7_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0xoanpFSTQyUkYxNy9HczkydUxrVG52SDN3RTVpV1k0cFp6UHllY2dLbHE3S0orYWRkbjArOXNyaDROMWhrUHo1RHRoeWxod2ZWcFdNK0tKa0NQSWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MjA5NDIwCWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNC42X3g2NC1zZXR1cC5leGUKR1pFcm55eWVnQ0x0Ujh0cUNaVVA4SnYrajAyUFRiTE1aYjRHQjJrelhJZ0dvbnUrNWV1bk1iakdWWlRETEdTcWhUWXJsWS9QQk9PcEoySHBDOGM2Q1E9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.4.6/SAPLoginManager_1.4.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0Y2Y0FvOTBmRDVlRW16WUM5bkp4SFNKTXRoUTIxVkRkNW8xeU9FbUp3MFl1YjEyZEFNRUtoTHRmdTVKc05Wamk1UnI0bzRXZ0dYditzVVduUnlMRHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MjUzMTg0CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNC43X3g2NC1zZXR1cC5leGUKYXRZenJqazVtcDZiVktYMXpZdm4velByU0V4RnJzM1A2S3pCVERmc0crQ0ZqYmhHSjl5WjBVdjNDUWFiTjFoQnp2SFpMNzdSOXk5cGxhRllHUExIREE9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.4.7/SAPLoginManager_1.4.7_x64-setup.exe"
     }
   }
 }
