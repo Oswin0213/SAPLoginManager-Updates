@@ -1,15 +1,15 @@
 {
-  "version": "1.4.7",
-  "notes": "- 新增：脚本面板 / 脚本库支持\"绑定文件夹\"，绑定后一键刷新即可同步文件夹内新增的脚本（替代原来的一次性导入）\n- 新增：脚本库也支持\"面板自启\"，解锁后自动打开\n- 新增：脚本执行支持中途终止（仅能打断脚本自身尚未执行的语句，无法撤销已经做出的操作）\n- 新增：首次启用 SAP GUI 脚本功能时增加风险确认提示；未启用时执行脚本会给出明确报错并引导前往设置开启\n- 修复：独立搜索窗口执行连接绑定的脚本时未正确限定所属系统，可能连到错误系统的问题\n- 优化：脚本执行目标定位在同 SID 的不同环境下更准确（新增客户端+用户名辅助判断）\n- 优化：连接脚本窗口右下角显示所属系统 SID\n- 修复：分组归档/删除后 VPN 页签仍显示已删除分组遗留的孤儿数据\n- 优化：VPN 无信息时的提示文案更简洁\n\n升级安装不会影响已有配置和激活状态。",
-  "pub_date": "2026-07-28T15:39:48.140Z",
+  "version": "1.5.0",
+  "notes": "- 新增：**项目信息**——分组右键可按客户公司记录行业、甲乙方立场，以及多段项目经历（项目名、角色、起止时间、工作事项、主要成果、技术栈）。每段经历支持折叠、复制、排序，并可关联一个本地文件夹（左键绑定、右键打开）\n- 新增：**生成项目经历**——「更多」菜单一键汇总所选分组，支持全选 / 反选，可导出为 Markdown、Word、TXT、HTML，或直接在浏览器预览\n- 新增：**脚本面板精简模式**——面板可收成一条约 140px 的竖条（最窄可拖到 58px），只留一列按钮，点击执行、再点停止；每个脚本可单独设置图标和短标签（右键菜单「精简外观」或按 `D`）。精简状态和窗口尺寸按连接记住\n- 新增：脚本面板标题栏增加**登录按钮**，可直接登录当前连接，不必回主窗口\n- 新增：精简按钮上**右键**可把所有已打开的脚本面板排成一行（自动避开任务栏）；关闭按钮上**右键**可一次关闭全部面板\n- 优化：软件显示名调整为「登录管理器」，并在关于软件、介绍页、README 补齐商标免责声明\n- 优化：进入「管理分组」模式后，分组右键菜单只保留重命名、归档、删除，与该模式的操作范围一致\n- 优化：脚本面板标题栏更紧凑，窄窗口下按钮不再被裁切\n- 修复：主窗口连接 / 分组右键菜单，在窗口较窄时子菜单会被裁剪或压住父菜单\n- 修复：主界面搜索输入后直接回车，现在会对第一条匹配结果生效，无需先按方向键\n- 修复：独立搜索窗口按 Esc 现在直接关闭窗口\n- 修复：脚本面板偶发「failed to acquire webview reference」并卡住无法关闭\n- 修复：脚本面板右键菜单在窗口失焦后不会自动关闭；点击脚本行没有选中反馈\n- 修复：英文界面下项目经历的起止时间仍显示中文日期格式\n\n升级安装不会影响已有配置和激活状态。",
+  "pub_date": "2026-08-03T06:03:05.372Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0Y2Y0FvOTBmRDVlRW16WUM5bkp4SFNKTXRoUTIxVkRkNW8xeU9FbUp3MFl1YjEyZEFNRUtoTHRmdTVKc05Wamk1UnI0bzRXZ0dYditzVVduUnlMRHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MjUzMTg0CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNC43X3g2NC1zZXR1cC5leGUKYXRZenJqazVtcDZiVktYMXpZdm4velByU0V4RnJzM1A2S3pCVERmc0crQ0ZqYmhHSjl5WjBVdjNDUWFiTjFoQnp2SFpMNzdSOXk5cGxhRllHUExIREE9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.4.7/SAPLoginManager_1.4.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa05SVVBlWjUxU3ZrRGNTNDAyNTJiMnhRK2d6TGZNVTcrcU1MV0dhQmhQMGpEaHhKa1pSakg2OXBDS3htUXVTdVAxc3VSYlhzYVFGOGFCUlBYdFFzTFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NzM2OTgyCWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4wX3g2NC1zZXR1cC5leGUKUFlCV3ZCeXpSY1hwaUtVSC8rQ09zcFhvM055cDBtcGZwNFJ6WVVseGp6bFNUcmo1L0R3NHdNdW9OVGR4WnZYbnhtcU1pL3lxSUN0aWJ2UnRDK1hNQnc9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.0/SAPLoginManager_1.5.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0Y2Y0FvOTBmRDVlRW16WUM5bkp4SFNKTXRoUTIxVkRkNW8xeU9FbUp3MFl1YjEyZEFNRUtoTHRmdTVKc05Wamk1UnI0bzRXZ0dYditzVVduUnlMRHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MjUzMTg0CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNC43X3g2NC1zZXR1cC5leGUKYXRZenJqazVtcDZiVktYMXpZdm4velByU0V4RnJzM1A2S3pCVERmc0crQ0ZqYmhHSjl5WjBVdjNDUWFiTjFoQnp2SFpMNzdSOXk5cGxhRllHUExIREE9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.4.7/SAPLoginManager_1.4.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa05SVVBlWjUxU3ZrRGNTNDAyNTJiMnhRK2d6TGZNVTcrcU1MV0dhQmhQMGpEaHhKa1pSakg2OXBDS3htUXVTdVAxc3VSYlhzYVFGOGFCUlBYdFFzTFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NzM2OTgyCWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4wX3g2NC1zZXR1cC5leGUKUFlCV3ZCeXpSY1hwaUtVSC8rQ09zcFhvM055cDBtcGZwNFJ6WVVseGp6bFNUcmo1L0R3NHdNdW9OVGR4WnZYbnhtcU1pL3lxSUN0aWJ2UnRDK1hNQnc9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.0/SAPLoginManager_1.5.0_x64-setup.exe"
     }
   }
 }
