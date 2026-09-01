@@ -1,15 +1,15 @@
 {
-  "version": "1.5.2",
-  "notes": "- 修复：授权状态长期不刷新——软件常驻托盘时，试用天数和激活状态一直停留在启动那一刻，解锁后可能误弹\"试用已到期\"；现在每小时并每次窗口聚焦时自动刷新\n- 修复：激活状态可能被误清——杀毒软件开机扫描锁定文件等瞬时读取失败曾被误判为\"用户篡改\"，导致激活信息被清空、已激活用户被提示试用到期\n- 修复：激活码过了有效期时错误提示\"试用已到期\"，现区分显示为\"许可已过期\"，并引导续期或重新激活\n\n升级安装不会影响已有配置和激活状态。",
-  "pub_date": "2026-08-09T09:48:45.263Z",
+  "version": "1.5.3",
+  "notes": "新增：VPN 一键分享——连接与分组右键菜单的 VPN 子菜单里可直接把名称、链接、客户端、账号密码、备注整理成文本复制走\n\n新增：找不到 SAP GUI 时给出引导——会列出已检查过的位置，支持重新检测，并可直接跳转设置指定 sapshcut.exe；设置里新增\"检测\"按钮当场验证\n\n新增：激活对话框新增\"复制诊断信息\"，遇到激活问题可一键复制发给作者\n\n修复：已激活用户切换网络环境（连断 VPN、有线转无线、插拔扩展坞等）后被反复要求重新激活\n\n修复：部分电脑找不到 SAP GUI 导致点登录没有反应，以及在设置里指定了路径仍然不生效\n\n修复：主窗口打不开、快捷键唤不出来，以及窗口跑到屏幕外看不见\n\n修复：若干稳定性问题\n\n升级安装不会影响已有配置和激活状态。",
+  "pub_date": "2026-09-01T03:37:36.113Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa05jd0k4QjgwODNhUGZKZ2t1VU5wc3BqeTc3SVl6K3hXZ2xZMHF0S0t0S3JvRjRLQ1F4WGorR3JZZ1VyNE56ZU8yUUdHbVovYkpHQ1d3YmJwd1hXUVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2MjY4OTE5CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4yX3g2NC1zZXR1cC5leGUKeGg1aFY3WENOVUNoMm5WYmNQSE9tdlY2VEtacXZQSDREblMvc3R5dDE1clZReFRtcHNyVGhZWUlXS1krdUw1bktRclROS1NOa2I3TGoxdytJQ2FvQXc9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.2/SAPLoginManager_1.5.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0tTMlZxYU9HRmVxWU1ScU1mQVJKODdNYzRycDdKY2xJSnV5OWp3K0RsWDFzVXZyRUUxY01iMWhvbm9tZ3oyYlFndWhlUWdGL2tkQ01jYWoyUjBYcWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MjMzODM4CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4zX3g2NC1zZXR1cC5leGUKdGwxMUtJZWJUcTc1c0kxVnBQbk05bEN1OUJOSkRVd05GNzdXUU54R1pEMU8zcUFmSkdsc0RjeXdjS0w5SEtpNWxDeVN3bGVzZ21WWkIrbWN6aElZQ2c9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.3/SAPLoginManager_1.5.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa05jd0k4QjgwODNhUGZKZ2t1VU5wc3BqeTc3SVl6K3hXZ2xZMHF0S0t0S3JvRjRLQ1F4WGorR3JZZ1VyNE56ZU8yUUdHbVovYkpHQ1d3YmJwd1hXUVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2MjY4OTE5CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4yX3g2NC1zZXR1cC5leGUKeGg1aFY3WENOVUNoMm5WYmNQSE9tdlY2VEtacXZQSDREblMvc3R5dDE1clZReFRtcHNyVGhZWUlXS1krdUw1bktRclROS1NOa2I3TGoxdytJQ2FvQXc9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.2/SAPLoginManager_1.5.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0tTMlZxYU9HRmVxWU1ScU1mQVJKODdNYzRycDdKY2xJSnV5OWp3K0RsWDFzVXZyRUUxY01iMWhvbm9tZ3oyYlFndWhlUWdGL2tkQ01jYWoyUjBYcWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MjMzODM4CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4zX3g2NC1zZXR1cC5leGUKdGwxMUtJZWJUcTc1c0kxVnBQbk05bEN1OUJOSkRVd05GNzdXUU54R1pEMU8zcUFmSkdsc0RjeXdjS0w5SEtpNWxDeVN3bGVzZ21WWkIrbWN6aElZQ2c9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.3/SAPLoginManager_1.5.3_x64-setup.exe"
     }
   }
 }
