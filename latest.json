@@ -1,15 +1,15 @@
 {
-  "version": "1.5.3",
-  "notes": "新增：VPN 一键分享——连接与分组右键菜单的 VPN 子菜单里可直接把名称、链接、客户端、账号密码、备注整理成文本复制走\n\n新增：找不到 SAP GUI 时给出引导——会列出已检查过的位置，支持重新检测，并可直接跳转设置指定 sapshcut.exe；设置里新增\"检测\"按钮当场验证\n\n新增：激活对话框新增\"复制诊断信息\"，遇到激活问题可一键复制发给作者\n\n修复：已激活用户切换网络环境（连断 VPN、有线转无线、插拔扩展坞等）后被反复要求重新激活\n\n修复：部分电脑找不到 SAP GUI 导致点登录没有反应，以及在设置里指定了路径仍然不生效\n\n修复：主窗口打不开、快捷键唤不出来，以及窗口跑到屏幕外看不见\n\n修复：若干稳定性问题\n\n升级安装不会影响已有配置和激活状态。",
-  "pub_date": "2026-09-01T03:37:36.113Z",
+  "version": "1.5.4",
+  "notes": "优化：全新「管理分组」界面——卡片式列表更清爽，活跃与已归档分组分区展示，悬停单行即可快速重命名、归档或删除，批量操作移至底部避免误触，支持按 Esc 快速退出\n\n新增：添加/编辑连接时可直接选择或更改所属分组，无需保存后再手动移动\n\n新增：「关于软件」新增产品官网入口\n\n修复：按快捷键唤起独立搜索窗口时，偶发光标未自动进入输入框的问题\n\n修复：其他已知问题，并进一步提升数据安全性与稳定性\n\n升级安装不会影响已有配置和激活状态。",
+  "pub_date": "2026-12-01T02:42:13.240Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0tTMlZxYU9HRmVxWU1ScU1mQVJKODdNYzRycDdKY2xJSnV5OWp3K0RsWDFzVXZyRUUxY01iMWhvbm9tZ3oyYlFndWhlUWdGL2tkQ01jYWoyUjBYcWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MjMzODM4CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4zX3g2NC1zZXR1cC5leGUKdGwxMUtJZWJUcTc1c0kxVnBQbk05bEN1OUJOSkRVd05GNzdXUU54R1pEMU8zcUFmSkdsc0RjeXdjS0w5SEtpNWxDeVN3bGVzZ21WWkIrbWN6aElZQ2c9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.3/SAPLoginManager_1.5.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0JKL0N4dURWYXU0L3d2b092a0VjQllnUldDT0E1SFNyU3UwVHcyTDNvZkxuUE1CMUJITXdtWTF2Rk9sWCtES201VFhIQlBRd01pUmd6ckdrS0xEV0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkyOTI5CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS40X3g2NC1zZXR1cC5leGUKNFNGUDF2aTRvUnVYK2ZMQVZuMUhwajV4UHRIMkF3Nng0a3RWeHRPWHJnQTlrSHJZUHA2cHN2dFhjeGNUeEo2R0tRT2lhUC8yM29QWSticjdvL3lSQlE9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.4/SAPLoginManager_1.5.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0tTMlZxYU9HRmVxWU1ScU1mQVJKODdNYzRycDdKY2xJSnV5OWp3K0RsWDFzVXZyRUUxY01iMWhvbm9tZ3oyYlFndWhlUWdGL2tkQ01jYWoyUjBYcWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MjMzODM4CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS4zX3g2NC1zZXR1cC5leGUKdGwxMUtJZWJUcTc1c0kxVnBQbk05bEN1OUJOSkRVd05GNzdXUU54R1pEMU8zcUFmSkdsc0RjeXdjS0w5SEtpNWxDeVN3bGVzZ21WWkIrbWN6aElZQ2c9PQo=",
-      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.3/SAPLoginManager_1.5.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZC9qay9zeU5qa0JKL0N4dURWYXU0L3d2b092a0VjQllnUldDT0E1SFNyU3UwVHcyTDNvZkxuUE1CMUJITXdtWTF2Rk9sWCtES201VFhIQlBRd01pUmd6ckdrS0xEV0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkyOTI5CWZpbGU6U0FQTG9naW5NYW5hZ2VyXzEuNS40X3g2NC1zZXR1cC5leGUKNFNGUDF2aTRvUnVYK2ZMQVZuMUhwajV4UHRIMkF3Nng0a3RWeHRPWHJnQTlrSHJZUHA2cHN2dFhjeGNUeEo2R0tRT2lhUC8yM29QWSticjdvL3lSQlE9PQo=",
+      "url": "https://github.com/Oswin0213/SAPLoginManager-Updates/releases/download/v1.5.4/SAPLoginManager_1.5.4_x64-setup.exe"
     }
   }
 }
